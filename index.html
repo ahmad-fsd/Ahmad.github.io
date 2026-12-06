@@ -1,95 +1,84 @@
- <!DOCTYPE html>
-<html lang="en">
+<!DOCTYPE html>
+<html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>NOOR BEAUTY SALON - Faisalabad</title>
+<title>AHMAD ESTATE - Canal Road Faisalabad | Plot, Ghar, Commercial</title>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:'Inter',sans-serif}
-body{background:#0f0a0f;color:#fff;overflow-x:hidden}
-@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
-@keyframes slideUp{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:translateY(0)}}
-@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.6)}100%{box-shadow:0 0 0 18px rgba(37,211,102,0)}}
-@keyframes shine{from{background-position:-200% center}to{background-position:200% center}}
-@keyframes zoom{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}
-@keyframes glow{0%,100%{text-shadow:0 0 10px #ff4d8d}50%{text-shadow:0 0 25px #ff4d8d,0 0 40px #ff8fab}}
-header{position:fixed;top:0;width:100%;z-index:100;display:flex;justify-content:space-between;align-items:center;padding:14px 5%;background:rgba(0,0,0,.92);backdrop-filter:blur(10px);border-bottom:2px solid #ff4d8d;animation:slideUp .8s}
-.logo{font-family:'Playfair Display',serif;font-size:27px;font-weight:900;line-height:1}.logo span{color:#ff4d8d;background:linear-gradient(90deg,#ff4d8d,#fff,#ff4d8d);background-size:200% auto;-webkit-background-clip:text;-webkit-text-fill-color:transparent;animation:shine 3s linear infinite}.logo small{display:block;font-size:9px;letter-spacing:4px;color:#aaa}
-.wa{background:#25D366;color:#fff;padding:12px 22px;border-radius:30px;text-decoration:none;font-weight:800;animation:pulse 2s infinite}
-.ticker{background:#ff4d8d;color:#fff;overflow:hidden;white-space:nowrap;padding:10px 0;font-weight:800;font-size:14px;margin-top:62px}
-.ticker div{display:inline-block;animation:marquee 22s linear infinite}
-.hero{min-height:95vh;background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.95)),url('https://images.unsplash.com/photo-1560066984-138dadb4c035?w=1200');background-size:cover;background-position:center;display:flex;flex-direction:column;justify-content:center;padding:110px 6% 60px;animation:slideUp 1s}
-.hero h1{font-family:'Playfair Display',serif;font-size:58px;line-height:1.05;animation:slideUp 1.2s}.hero h1 span{color:#ff4d8d;animation:glow 2s ease-in-out infinite}
-.hero p{margin:20px 0;color:#ddd;max-width:650px;font-size:18px;line-height:1.6;animation:slideUp 1.4s}
-.btn1{background:#ff4d8d;color:#fff;padding:16px 30px;border-radius:30px;text-decoration:none;font-weight:800;display:inline-block;transition:.3s}.btn1:hover{transform:scale(1.05)}
-.btn2{border:1px solid #fff;color:#fff;padding:16px 30px;border-radius:30px;text-decoration:none;font-weight:700;display:inline-block;margin-left:10px}
-.stats{display:flex;gap:15px;flex-wrap:wrap;margin-top:30px}.stat{background:rgba(255,255,255,.1);backdrop-filter:blur(10px);padding:18px 22px;border-radius:16px;border:1px solid rgba(255,255,255,.2);animation:float 3s ease-in-out infinite}.stat b{font-size:24px;color:#ff4d8d;display:block}.stat span{font-size:12px;color:#ccc}
-section{padding:60px 5%}
-h2{font-family:'Playfair Display',serif;font-size:36px;margin-bottom:10px}h2 span{color:#ff4d8d}
-.cat{margin:40px 0 10px;font-family:'Playfair Display',serif;font-size:28px;border-left:5px solid #ff4d8d;padding-left:15px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:22px;margin-top:20px}
-.card{background:#1a101a;border-radius:22px;overflow:hidden;border:1px solid #2a2a2a;transition:.4s;animation:slideUp .8s}.card:hover{transform:translateY(-10px) scale(1.02);border-color:#ff4d8d;box-shadow:0 20px 40px rgba(255,77,141,.25)}
-.card img{width:100%;height:210px;object-fit:cover;animation:zoom 6s ease-in-out infinite}
-.info{padding:18px}.badge{background:#ff4d8d;color:#fff;font-size:11px;font-weight:800;padding:5px 11px;border-radius:20px}
-.info h3{margin:12px 0 5px;font-size:18px}.info p{color:#aaa;font-size:13px;line-height:1.5}.price{font-size:21px;font-weight:800;color:#ff4d8d;margin:12px 0}
-.order{display:block;text-align:center;background:#25D366;color:#fff;padding:13px;border-radius:12px;text-decoration:none;font-weight:800}.order:hover{transform:scale(1.03)}
-.call{display:block;text-align:center;border:1px solid #444;color:#fff;padding:11px;border-radius:12px;text-decoration:none;font-weight:700;margin-top:8px}
-.contact{background:linear-gradient(135deg,#2b0a1a,#0f0a0f);border:1px solid #ff4d8d;border-radius:25px;padding:40px;text-align:center;animation:float 4s ease-in-out infinite}
-.wa-float{position:fixed;bottom:20px;right:20px;background:#25D366;width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:30px;text-decoration:none;z-index:200;animation:pulse 2s infinite}
-footer{padding:25px;text-align:center;color:#777;border-top:1px solid #222}
+body{background:#f8f9fa;color:#222;overflow-x:hidden}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@keyframes shine{0%{background-position:-200% center}100%{background-position:200% center}}
+@keyframes pop{0%{transform:scale(0.9);opacity:0}100%{transform:scale(1);opacity:1}}
+@keyframes marquee{0%{transform:translateX(100%)}100%{transform:translateX(-100%)}}
+@keyframes glow{0%,100%{box-shadow:0 0 10px #25D366}50%{box-shadow:0 0 25px #25D366}}
+header{position:fixed;top:0;width:100%;z-index:100;display:flex;justify-content:space-between;align-items:center;padding:14px 5%;background:#fff;border-bottom:3px solid #0a7a42;box-shadow:0 2px 10px rgba(0,0,0,.1)}
+.logo{font-family:'Playfair Display',serif;font-size:26px;font-weight:900;color:#0a3d24}.logo span{color:#0a7a42}.logo small{display:block;font-size:10px;letter-spacing:3px;color:#888;font-family:'Inter',sans-serif}
+.wa{background:#25D366;color:#fff;padding:12px 20px;border-radius:30px;text-decoration:none;font-weight:800;animation:glow 2s infinite}
+.marquee{background:#0a7a42;color:#fff;padding:10px;overflow:hidden;white-space:nowrap;margin-top:68px}
+.marquee span{display:inline-block;animation:marquee 20s linear infinite;font-weight:800}
+.hero{min-height:88vh;background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.75)),url('https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1200');background-size:cover;background-position:center;display:flex;flex-direction:column;justify-content:center;padding:80px 6%;color:#fff}
+.hero h1{font-family:'Playfair Display',serif;font-size:56px;line-height:1.05;animation:pop .8s}.hero h1 span{background:linear-gradient(90deg,#fff,#ffd700,#fff,#7CFC00);background-size:200% auto;-webkit-background-clip:text;-webkit-text-fill-color:transparent;animation:shine 3s linear infinite}
+.hero p{margin:20px 0;max-width:650px;font-size:18px;line-height:1.6}
+.btn1{background:#0a7a42;color:#fff;padding:16px 32px;border-radius:30px;text-decoration:none;font-weight:800;display:inline-block;animation:float 2s infinite}.btn2{border:2px solid #fff;color:#fff;padding:16px 30px;border-radius:30px;text-decoration:none;font-weight:700;display:inline-block;margin-left:10px}
+section{padding:55px 5%}
+h2{font-family:'Playfair Display',serif;font-size:36px;color:#0a3d24}h2 span{color:#0a7a42}
+.cat{margin:40px 0 10px;font-family:'Playfair Display',serif;font-size:28px;border-left:6px solid #0a7a42;padding-left:14px;color:#0a3d24}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:22px;margin-top:20px}
+.card{background:#fff;border-radius:22px;overflow:hidden;border:1px solid #e0e0e0;transition:0.3s;animation:pop .6s}.card:hover{transform:translateY(-8px);box-shadow:0 15px 30px rgba(10,122,66,.25)}
+.card img{width:100%;height:220px;object-fit:cover}
+.info{padding:18px}.badge{background:#0a7a42;color:#fff;font-size:11px;font-weight:800;padding:6px 12px;border-radius:20px}.badge2{background:#ffd700;color:#000;font-size:11px;font-weight:800;padding:6px 12px;border-radius:20px}
+.info h3{margin:12px 0 5px;font-size:19px}.info p{color:#777;font-size:13px;line-height:1.5}.price{font-size:21px;font-weight:800;color:#0a7a42;margin:10px 0}.old{color:#aaa;text-decoration:line-through;font-size:14px;margin-left:6px}
+.order{display:block;text-align:center;background:#25D366;color:#fff;padding:13px;border-radius:12px;text-decoration:none;font-weight:800}.call{display:block;text-align:center;border:1px solid #0a7a42;color:#0a7a42;padding:11px;border-radius:12px;text-decoration:none;font-weight:700;margin-top:8px}
+.offer{background:linear-gradient(45deg,#0a7a42,#00c853,#ffd700);border-radius:25px;padding:35px;text-align:center;color:#fff;animation:float 3s infinite}
+.contact{background:#fff;border:3px solid #0a7a42;border-radius:25px;padding:40px;text-align:center}
+footer{padding:25px;text-align:center;color:#888;border-top:1px solid #eee}
 @media(max-width:700px){.hero h1{font-size:38px}}
 </style>
 </head>
 <body>
-<header><div class="logo">NOOR <span>BEAUTY SALON</span><small>CANAL ROAD • FAISALABAD</small></div><a class="wa" href="https://wa.me/923019485263" target="_blank">Book Now</a></header>
-<div class="ticker"><div>✨ FACIAL • MANICURE • PEDICURE • HAIR CUT • BRIDAL MAKEUP • WAXING • MEHNDI • 20% OFF ON BRIDAL PACKAGE • CALL 0301-9485263 • NOOR BEAUTY SALON • CANAL ROAD FAISALABAD •&nbsp;</div></div>
+<header><div class="logo">AHMAD <span>ESTATE</span><small>CANAL ROAD • FAISALABAD</small></div><a class="wa" href="https://wa.me/923019485263" target="_blank">WhatsApp</a></header>
+
+<div class="marquee"><span>🏡 CANAL ROAD FAISALABAD ME PLOT • GHAR • COMMERCIAL 🏡 CASH + INSTALLMENT DONO AVAILABLE 🏡 FREE VISIT KARAIN 🏡 AHMAD ESTATE 🏡</span></div>
 
 <div class="hero">
-<p style="color:#ff4d8d;letter-spacing:3px;font-weight:800">★ NOOR BEAUTY SALON • CANAL ROAD FAISALABAD ★</p>
-<h1>Apki Khubsurti,<br><span>Hamari Zimmedari.</span><br>Feel Like A Queen.</h1>
-<p>Facial, Manicure, Pedicure, Hair, Makeup, Mehndi - Sab Kuch Ek Hi Jagah, Neat & Clean Salon, Professional Staff. Dulhan se lekar Party tak - Sab Tayyar Yahan Hota Hai.</p>
-<br><div><a class="btn1" href="#services">Services Dekhein →</a><a class="btn2" href="https://wa.me/923019485263">Call 0301-9485263</a></div>
-<div class="stats"><div class="stat"><b>1000+</b><span>Happy Clients</span></div><div class="stat"><b>50+</b><span>Bridal Ready</span></div><div class="stat"><b>100%</b><span>Clean & Safe</span></div><div class="stat"><b>10 AM - 9 PM</b><span>Open Daily</span></div></div>
+<p style="color:#ffd700;letter-spacing:3px;font-weight:800">★ AHMAD ESTATE • CANAL ROAD FAISALABAD ★</p>
+<h1>Plot, Ghar Aur<br><span>Commercial - Sab</span><br>Ek Jagah, Genuine Rate.</h1>
+<p>Canal Road, Jaranwala Road, Samundri Road, Satiana Road - Har Society Me Plot Available Hai. File Clear, Registry Clear, Koi Fraud Nahi. Pehle Visit Karein, Phir Faisla Karein.</p>
+<br><div><a class="btn1" href="#plots">Plots Dekhein 🏡</a><a class="btn2" href="https://wa.me/923019485263">Call 0301-9485263</a></div>
 </div>
 
-<section id="services">
-<h2>Our <span>Services - With Price</span></h2>
-<p style="color:#aaa">Sab Prices Fixed Hain. Koi Hidden Charges Nahi. Booking Ke Liye WhatsApp Karein.</p>
+<section id="plots">
+<h2>Ahmad Estate <span>Hot Deals - 12 Properties</span></h2>
+<p style="color:#888">Sab Properties Genuine Hain - Registry / Intqaal Clear - Visit FREE Hai</p>
 
-<h3 class="cat">💅 Nails - Manicure / Pedicure</h3><div class="grid">
-<div class="card"><img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=800"><div class="info"><span class="badge">NAILS • BEST SELLER</span><h3>Manicure - Classic</h3><p>Nails Cutting, Cleaning, Massage, Polish • 45 Min • Neat & Clean</p><div class="price">Rs. 1,500</div><a class="order" href="https://wa.me/923019485263?text=Mujhe Manicure karwana hai" target="_blank">WhatsApp Par Book Karein</a><a class="call" href="tel:03019485263">📞 Call 0301-9485263</a></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1519415943484-9fa1873496d4?w=800"><div class="info"><span class="badge">NAILS</span><h3>Pedicure - Classic</h3><p>Foot Scrub, Cleaning, Massage, Polish • 60 Min • Relaxing</p><div class="price">Rs. 2,000</div><a class="order" href="https://wa.me/923019485263?text=Mujhe Pedicure karwana hai" target="_blank">WhatsApp Par Book Karein</a><a class="call" href="tel:03019485263">📞 Call 0301-9485263</a></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=800"><div class="info"><span class="badge">NAILS • COMBO</span><h3>Manicure + Pedicure - Combo</h3><p>Dono Ek Sath • Scrub + Massage + Polish • 90 Min • Save 500</p><div class="price">Rs. 3,000 <span style="font-size:13px;color:#aaa;text-decoration:line-through">3,500</span></div><a class="order" href="https://wa.me/923019485263?text=Mujhe Manicure + Pedicure Combo chahiye" target="_blank">WhatsApp Par Book Karein</a><a class="call" href="tel:03019485263">📞 Call 0301-9485263</a></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1610992015732-2449b76344bc?w=800"><div class="info"><span class="badge">NAILS • PREMIUM</span><h3>Nail Art / Extension</h3><p>Acrylic / Gel Nails • Fancy Design • Party / Bridal</p><div class="price">Rs. 4,500</div><a class="order" href="https://wa.me/923019485263?text=Mujhe Nail Art karwana hai" target="_blank">WhatsApp Par Book Karein</a><a class="call" href="tel:03019485263">📞 Call 0301-9485263</a></div></div>
+<div class="offer"><h2 style="color:#fff">🎉 OFFER - Aaj Visit Karne Par Registry FREE 🎉</h2><p style="margin:10px 0">Canal Road Wale Plots Par Special Discount - Sirf Is Hafte</p><a href="https://wa.me/923019485263?text=Mujhe Ahmad Estate ka Offer chahiye" style="background:#fff;color:#0a7a42;padding:14px 28px;border-radius:30px;text-decoration:none;font-weight:800;display:inline-block">Offer Hasil Karein →</a></div>
+
+<h3 class="cat">🏡 Plots - Canal Road & City</h3><div class="grid">
+<div class="card"><img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=800"><div class="info"><span class="badge">HOT DEAL</span><h3>5 Marla Plot - Canal Road</h3><p>📍 Canal Road, Faisalabad • Gated Society • Gas Bijli Pani • Ready Possession</p><div class="price">Rs. 45,00,000 <span class="old">Rs. 52,00,000</span></div><a class="order" href="https://wa.me/923019485263?text=Mujhe Canal Road 5 Marla Plot chahiye" target="_blank">WhatsApp Par Detail Mangwain</a><a class="call" href="tel:03019485263">📞 Call 0301-9485263</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=800"><div class="info"><span class="badge">NEW</span><h3>10 Marla Plot - Citi Housing</h3><p>📍 Citi Housing Faisalabad • Park Facing • All Dues Clear</p><div class="price">Rs. 1,15,00,000 <span class="old">Rs. 1,30,00,000</span></div><a class="order" href="https://wa.me/923019485263?text=Mujhe Citi Housing 10 Marla Plot chahiye" target="_blank">WhatsApp Par Detail Mangwain</a><a class="call" href="tel:03019485263">📞 Call 0301-9485263</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=800"><div class="info"><span class="badge2">INSTALLMENT</span><h3>3 Marla Plot - Installment Par</h3><p>📍 Samundri Road • 3 Saal Installment • Booking Sirf 3 Lakh Se</p><div class="price">Rs. 18,00,000 <span class="old">Rs. 22,00,000</span></div><a class="order" href="https://wa.me/923019485263?text=Mujhe 3 Marla Installment Plot chahiye" target="_blank">WhatsApp Par Detail Mangwain</a><a class="call" href="tel:03019485263">📞 Call 0301-9485263</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800"><div class="info"><span class="badge">URGENT SALE</span><h3>1 Kanal Plot - Jaranwala Road</h3><p>📍 Jaranwala Road • Corner • Main Road • Investor Rate</p><div class="price">Rs. 2,40,00,000 <span class="old">Rs. 2,80,00,000</span></div><a class="order" href="https://wa.me/923019485263?text=Mujhe 1 Kanal Plot chahiye" target="_blank">WhatsApp Par Detail Mangwain</a><a class="call" href="tel:03019485263">📞 Call 0301-9485263</a></div></div>
 </div>
 
-<h3 class="cat">✨ Skin - Facial / Clean Up</h3><div class="grid">
-<div class="card"><img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=800"><div class="info"><span class="badge">SKIN</span><h3>Facial - Whitening / Gold</h3><p>Deep Cleansing, Scrub, Massage, Mask • 60 Min • Glow Facial</p><div class="price">Rs. 3,500</div><a class="order" href="https://wa.me/923019485263?text=Mujhe Facial karwana hai" target="_blank">WhatsApp Par Book Karein</a><a class="call" href="tel:03019485263">📞 Call 0301-9485263</a></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?w=800"><div class="info"><span class="badge">SKIN • PREMIUM</span><h3>Hydra Facial - Premium</h3><p>Hydra Machine • Deep Glow • Blackheads Remove • 75 Min</p><div class="price">Rs. 8,000</div><a class="order" href="https://wa.me/923019485263?text=Mujhe Hydra Facial karwana hai" target="_blank">WhatsApp Par Book Karein</a><a class="call" href="tel:03019485263">📞 Call 0301-9485263</a></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=800"><div class="info"><span class="badge">SKIN</span><h3>Clean Up + Threading</h3><p>Face Clean Up • Eyebrow + Upper Lips Threading • 40 Min</p><div class="price">Rs. 1,800</div><a class="order" href="https://wa.me/923019485263?text=Mujhe Clean Up + Threading karwana hai" target="_blank">WhatsApp Par Book Karein</a><a class="call" href="tel:03019485263">📞 Call 0301-9485263</a></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1583001931096-959e9a1a6223?w=800"><div class="info"><span class="badge">SKIN</span><h3>Waxing - Full Body / Half</h3><p>Full Arms + Legs + Underarms • Soft Wax • No Pain Gel</p><div class="price">Rs. 2,500</div><a class="order" href="https://wa.me/923019485263?text=Mujhe Waxing karwani hai" target="_blank">WhatsApp Par Book Karein</a><a class="call" href="tel:03019485263">📞 Call 0301-9485263</a></div></div>
+<h3 class="cat">🏠 Ghar / Houses - Ready To Move</h3><div class="grid">
+<div class="card"><img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800"><div class="info"><span class="badge2">READY HOUSE</span><h3>5 Marla Brand New Ghar - Canal Road</h3><p>4 Bed • 4 Bath • Spanish Design • Gas + Solar • Ready</p><div class="price">Rs. 2,25,00,000 <span class="old">Rs. 2,55,00,000</span></div><a class="order" href="https://wa.me/923019485263?text=Mujhe 5 Marla Ghar chahiye" target="_blank">WhatsApp Par Video Mangwain</a><a class="call" href="tel:03019485263">📞 Call 0301-9485263</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=800"><div class="info"><span class="badge">NEW</span><h3>10 Marla Ghar - Madina Town</h3><p>5 Bed • Drawing • Double Unit • A+ Construction</p><div class="price">Rs. 4,10,00,000 <span class="old">Rs. 4,50,00,000</span></div><a class="order" href="https://wa.me/923019485263?text=Mujhe Madina Town Ghar chahiye" target="_blank">WhatsApp Par Video Mangwain</a><a class="call" href="tel:03019485263">📞 Call 0301-9485263</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800"><div class="info"><span class="badge2">INSTALLMENT</span><h3>3 Marla Ghar - Satiana Road</h3><p>3 Bed • Installment Par • 2 Saal Plan • New</p><div class="price">Rs. 95,00,000 <span class="old">Rs. 1,10,00,000</span></div><a class="order" href="https://wa.me/923019485263?text=Mujhe 3 Marla Ghar chahiye" target="_blank">WhatsApp Par Video Mangwain</a><a class="call" href="tel:03019485263">📞 Call 0301-9485263</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=800"><div class="info"><span class="badge">LUXURY</span><h3>1 Kanal Kothi - Canal Road</h3><p>6 Bed • Swimming Pool • Home Theatre • Luxury</p><div class="price">Rs. 9,50,00,000 <span class="old">Rs. 11,00,00,000</span></div><a class="order" href="https://wa.me/923019485263?text=Mujhe 1 Kanal Kothi chahiye" target="_blank">WhatsApp Par Video Mangwain</a><a class="call" href="tel:03019485263">📞 Call 0301-9485263</a></div></div>
 </div>
 
-<h3 class="cat">💇 Hair - Cut / Colour / Keratin</h3><div class="grid">
-<div class="card"><img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=800"><div class="info"><span class="badge">HAIR</span><h3>Hair Cut + Blow Dry</h3><p>Any Style • Layer / Step / Bob • Wash + Cut + Blow Dry</p><div class="price">Rs. 1,200</div><a class="order" href="https://wa.me/923019485263?text=Mujhe Hair Cut karwana hai" target="_blank">WhatsApp Par Book Karein</a><a class="call" href="tel:03019485263">📞 Call 0301-9485263</a></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?w=800"><div class="info"><span class="badge">HAIR</span><h3>Hair Colour / Highlights</h3><p>Full Colour • Highlights • Balayage • Imported Colour</p><div class="price">Rs. 6,000</div><a class="order" href="https://wa.me/923019485263?text=Mujhe Hair Colour karwana hai" target="_blank">WhatsApp Par Book Karein</a><a class="call" href="tel:03019485263">📞 Call 0301-9485263</a></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1522338140262-f46f5913618a?w=800"><div class="info"><span class="badge">HAIR • PREMIUM</span><h3>Keratin / Rebonding</h3><p>Smooth Silky Hair • 6 Month Lasting • Damage Repair</p><div class="price">Rs. 12,000</div><a class="order" href="https://wa.me/923019485263?text=Mujhe Keratin karwana hai" target="_blank">WhatsApp Par Book Karein</a><a class="call" href="tel:03019485263">📞 Call 0301-9485263</a></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1512690459411-b9245aed614b?w=800"><div class="info"><span class="badge">HAIR</span><h3>Hair Spa / Protein Treatment</h3><p>Hair Fall Control • Protein Mask • Head Massage • 60 Min</p><div class="price">Rs. 3,000</div><a class="order" href="https://wa.me/923019485263?text=Mujhe Hair Spa karwana hai" target="_blank">WhatsApp Par Book Karein</a><a class="call" href="tel:03019485263">📞 Call 0301-9485263</a></div></div>
-</div>
-
-<h3 class="cat">👰 Bridal / Makeup / Mehndi</h3><div class="grid">
-<div class="card"><img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=800"><div class="info"><span class="badge">BRIDAL • MOST LOVED</span><h3>Bridal Makeup - Full Package</h3><p>Bridal Makeup + Hair + Dupatta Setting + Lashes • Full Day</p><div class="price">Rs. 25,000</div><a class="order" href="https://wa.me/923019485263?text=Mujhe Bridal Package chahiye" target="_blank">WhatsApp Par Book Karein</a><a class="call" href="tel:03019485263">📞 Call 0301-9485263</a></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=800"><div class="info"><span class="badge">PARTY</span><h3>Party Makeup - Soft / Heavy</h3><p>Party / Engagement / Nikkah • Hair + Makeup • 2 Hours</p><div class="price">Rs. 8,000</div><a class="order" href="https://wa.me/923019485263?text=Mujhe Party Makeup chahiye" target="_blank">WhatsApp Par Book Karein</a><a class="call" href="tel:03019485263">📞 Call 0301-9485263</a></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1610992015732-2449b76344bc?w=800"><div class="info"><span class="badge">MEHNDI</span><h3>Mehndi - Bridal / Simple</h3><p>Bridal Full Hands • Simple Design • Arabic • Finger Mehndi</p><div class="price">Rs. 2,000 se</div><a class="order" href="https://wa.me/923019485263?text=Mujhe Mehndi lagwani hai" target="_blank">WhatsApp Par Book Karein</a><a class="call" href="tel:03019485263">📞 Call 0301-9485263</a></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?w=800"><div class="info"><span class="badge">SPECIAL</span><h3>Dulhan Package - All In One</h3><p>Facial + Manicure + Pedicure + Waxing + Bridal Makeup + Mehndi</p><div class="price">Rs. 35,000 <span style="font-size:13px;color:#aaa;text-decoration:line-through">45,000</span></div><a class="order" href="https://wa.me/923019485263?text=Mujhe Dulhan Full Package chahiye" target="_blank">WhatsApp Par Book Karein</a><a class="call" href="tel:03019485263">📞 Call 0301-9485263</a></div></div>
+<h3 class="cat">🏪 Commercial - Shop / Plaza / Office</h3><div class="grid">
+<div class="card"><img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800"><div class="info"><span class="badge">COMMERCIAL</span><h3>Shop - Main Canal Road</h3><p>Main Road • 10x20 • Rent 1 Lakh / Month • Best Location</p><div class="price">Rs. 1,80,00,000 <span class="old">Rs. 2,00,00,000</span></div><a class="order" href="https://wa.me/923019485263?text=Mujhe Canal Road Shop chahiye" target="_blank">WhatsApp Par Detail Mangwain</a><a class="call" href="tel:03019485263">📞 Call 0301-9485263</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800"><div class="info"><span class="badge2">PLAZA</span><h3>Commercial Plaza - Jinnah Colony</h3><p>4 Floor • 8 Shops • Full Rent Income • Investor Deal</p><div class="price">Rs. 6,50,00,000 <span class="old">Rs. 7,20,00,000</span></div><a class="order" href="https://wa.me/923019485263?text=Mujhe Plaza chahiye" target="_blank">WhatsApp Par Detail Mangwain</a><a class="call" href="tel:03019485263">📞 Call 0301-9485263</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=800"><div class="info"><span class="badge">OFFICE</span><h3>Office - Kohinoor City</h3><p>2nd Floor • Furnished • Lift • Parking • Ready</p><div class="price">Rs. 85,00,000 <span class="old">Rs. 95,00,000</span></div><a class="order" href="https://wa.me/923019485263?text=Mujhe Kohinoor Office chahiye" target="_blank">WhatsApp Par Detail Mangwain</a><a class="call" href="tel:03019485263">📞 Call 0301-9485263</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800"><div class="info"><span class="badge2">FILE</span><h3>File - 【entity-FDA¦canonical_name=FDA】 City Faisalabad</h3><p>5 Marla File • All Dues Clear • Transfer Ready</p><div class="price">Rs. 32,00,000 <span class="old">Rs. 38,00,000</span></div><a class="order" href="https://wa.me/923019485263?text=Mujhe 【entity-FDA¦canonical_name=FDA】 City File chahiye" target="_blank">WhatsApp Par Detail Mangwain</a><a class="call" href="tel:03019485263">📞 Call 0301-9485263</a></div></div>
 </div>
 
 </section>
 
-<section><div class="contact"><h2>Visit <span>Noor Beauty Salon</span></h2><p style="color:#ccc;margin:14px 0">📍 Canal Road, Faisalabad | Rozana 10 AM - 9 PM | Ladies Only Salon</p><h3 style="font-size:30px">📞 0301-9485263</h3><p style="color:#ff4d8d;margin:10px 0;font-weight:700">Booking Ke Liye Abhi WhatsApp Karein - Seat Confirm Ho Jayegi!</p><br><a class="wa" style="display:inline-block;padding:16px 32px;font-size:18px" href="https://wa.me/923019485263?text=Assalam-o-Alaikum, Mujhe Noor Salon me Booking Karwani Hai" target="_blank">WhatsApp Par Book Karein</a></div></section>
-<a class="wa-float" href="https://wa.me/923019485263" target="_blank">💬</a>
-<footer>© 2026 NOOR BEAUTY SALON - Canal Road, Faisalabad | 0301-9485263</footer>
+<section><div class="contact"><h2>Visit <span>Ahmad Estate</span></h2><p style="color:#666;margin:14px 0">📍 Canal Road, Faisalabad | Rozana 9 AM - 9 PM | FREE Visit + FREE Mashwara</p><h3 style="font-size:30px;color:#0a7a42">📞 0301-9485263</h3><br><a class="wa" style="display:inline-block;padding:16px 32px;font-size:18px" href="https://wa.me/923019485263?text=Assalam-o-Alaikum Ahmad Bhai, Mujhe Plot / Ghar Lena Hai" target="_blank">WhatsApp Par Baat Karein</a><p style="margin-top:15px;color:#888;font-size:13px">Registry Clear • Intqaal Clear • No Fraud • 100% Genuine</p></div></section>
+<footer>© 2026 AHMAD ESTATE - Canal Road, Faisalabad | 0301-9485263</footer>
 </body>
-</html>
+</html> 
