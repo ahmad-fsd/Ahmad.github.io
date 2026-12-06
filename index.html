@@ -1,56 +1,21 @@
  <!DOCTYPE html>
-<html lang="ur">
+<html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ahmad Estate - Faisalabad</title>
+<title>AHMAD ESTATE - Auto Animation</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
-*{box-sizing:border-box} body{font-family:Arial;margin:0;background:#f2f2f2}
-.top{background:#0a7a42;color:#fff;padding:35px 15px;text-align:center}
-.top h1{margin:0;font-size:34px} .top p{margin:8px 0 0}
-.badge{background:#fff;color:#0a7a42;padding:6px 14px;border-radius:20px;display:inline-block;margin-top:12px;font-weight:bold}
-.card{background:#fff;margin:15px;padding:20px;border-radius:14px;box-shadow:0 2px 10px #0001}
-.card h2{color:#0a7a42;margin-top:0}
-.service{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid #eee}
-.service b{color:#0a7a42}
-input,select{width:100%;padding:13px;margin:8px 0;border:1px solid #ddd;border-radius:8px}
-.btn{width:100%;background:#25D366;color:#fff;border:none;padding:15px;border-radius:8px;font-size:17px;font-weight:bold}
-.btn2{background:#0a7a42;margin-top:10px}
-.center{text-align:center} .small{color:#666;font-size:13px}
-@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
-.float{animation:float 3s ease-in-out infinite}
-</style>
-</head>
-<body>
-<div class="top">
-<h1>🏡 Ahmad Estate</h1>
-<p>Faisalabad ka Bharosemand Property Dealer</p>
-<div class="badge">✅ 100% Verified Plots & Ghar</div>
-</div>
-
-<div class="card float">
-<h2>🔥 Aaj ki Best Deals</h2>
-<div class="service"><span>5 Marla Plot - Eden Garden</span><b>45 Lakh</b></div>
-<div class="service"><span>10 Marla Ghar - Madina Town</span><b>1.8 Crore</b></div>
-<div class="service"><span>1 Kanal Plot - Citi Housing</span><b>1.2 Crore</b></div>
-<div class="service"><span>Shop - D-Ground</span><b>85 Lakh</b></div>
-</div>
-
-<div class="card">
-<h2>📝 Plot Ki Price Maloom Karain</h2>
-<select><option>Area Chunain</option><option>Eden Garden</option><option>Madina Town</option><option>Citi Housing</option><option>D-Ground</option></select>
-<select><option>Size Chunain</option><option>5 Marla</option><option>10 Marla</option><option>1 Kanal</option></select>
-<input placeholder="Apna Naam Likhen">
-<input placeholder="WhatsApp Number - 03xx-xxxxxxx">
-<button class="btn" onclick="alert('Shukriya! Ahmad bhai aap se jald rabta karenge.')">📲 WhatsApp Par Rate Mangwain</button>
-<button class="btn btn2" onclick="alert('Call karein: 0300-1234567')">📞 Abhi Call Karain</button>
-<p class="center small">Faisalabad - Main Susan Road | Rozana Subah 9 se Raat 9 tak</p>
-</div>
-
-<div class="card center">
-<h2>⭐ Hamari Khidmat</h2>
-<p>✔️ Registry / Inteqal ✔️ File Verification ✔️ Qistoon Par Plot ✔️ Ghar Ki Kharid o Farokht</p>
-<p><b>Ahmad Estate - Naam hi Kafi Hai</b></p>
-</div>
-</body>
-</html>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Inter',sans-serif}
+body{background:#0b0b0b;color:#fff;overflow-x:hidden}
+header{position:fixed;top:0;width:100%;z-index:100;display:flex;justify-content:space-between;align-items:center;padding:15px 5%;background:#000;border-bottom:1px solid #c9a227}
+.logo{font-family:'Playfair Display',serif;font-size:26px;font-weight:900}.logo span{color:#c9a227}.logo small{display:block;font-size:10px;letter-spacing:4px;color:#aaa}
+.wa{background:#25D366;color:#fff;padding:12px 22px;border-radius:30px;text-decoration:none;font-weight:800;animation:btnPulse 1.5s infinite}
+.hero{min-height:88vh;background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.92)),url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200');background-size:cover;background-position:center;display:flex;flex-direction:column;justify-content:center;padding:110px 6% 60px}
+.hero h1{font-family:'Playfair Display',serif;font-size:56px;line-height:1.05;animation:slideUp 1s ease}.hero h1 span{color:#c9a227}
+.hero p{margin:20px 0;color:#ddd;max-width:650px;font-size:18px;line-height:1.6}
+.btn1{background:#c9a227;color:#000;padding:16px 30px;border-radius:30px;text-decoration:none;font-weight:800;display:inline-block;animation:btnPulse 2s infinite}
+.btn2{border:1px solid #fff;color:#fff;padding:16px 30px;border-radius:30px;text-decoration:none;font-weight:700;display:inline-block;margin-left:10px}
+section{padding:60px 5%}
+h2{font-family:'Playfair Display',serif;font-size:36px;margin-bottom:10px}h2 span{color:#c9a227}
+.cat{margin:40px 0 10px;font-family:'Playfair Display',serif;font-size:28px;border-left:5px solid #c9a227;padding-left:15px}
