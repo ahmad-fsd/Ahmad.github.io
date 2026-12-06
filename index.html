@@ -1,84 +1,92 @@
-<!DOCTYPE html>
+ <!DOCTYPE html>
 <html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AHMAD ESTATE - Canal Road Faisalabad | Plot, Ghar, Commercial</title>
+<title>AHMAD ESTATE - Faisalabad | SUPER ANIMATED</title>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:'Inter',sans-serif}
-body{background:#f8f9fa;color:#222;overflow-x:hidden}
-@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+body{background:#f0fff4;color:#222;overflow-x:hidden}
+/* === SUPER ANIMATIONS === */
+@keyframes upDown{0%,100%{transform:translateY(0)}50%{transform:translateY(-15px)}}
+@keyframes leftRight{0%{transform:translateX(100%)}100%{transform:translateX(-100%)}}
+@keyframes blink{0%,100%{opacity:1;transform:scale(1)}50%{opacity:0.5;transform:scale(1.1)}}
 @keyframes shine{0%{background-position:-200% center}100%{background-position:200% center}}
-@keyframes pop{0%{transform:scale(0.9);opacity:0}100%{transform:scale(1);opacity:1}}
-@keyframes marquee{0%{transform:translateX(100%)}100%{transform:translateX(-100%)}}
-@keyframes glow{0%,100%{box-shadow:0 0 10px #25D366}50%{box-shadow:0 0 25px #25D366}}
-header{position:fixed;top:0;width:100%;z-index:100;display:flex;justify-content:space-between;align-items:center;padding:14px 5%;background:#fff;border-bottom:3px solid #0a7a42;box-shadow:0 2px 10px rgba(0,0,0,.1)}
-.logo{font-family:'Playfair Display',serif;font-size:26px;font-weight:900;color:#0a3d24}.logo span{color:#0a7a42}.logo small{display:block;font-size:10px;letter-spacing:3px;color:#888;font-family:'Inter',sans-serif}
-.wa{background:#25D366;color:#fff;padding:12px 20px;border-radius:30px;text-decoration:none;font-weight:800;animation:glow 2s infinite}
-.marquee{background:#0a7a42;color:#fff;padding:10px;overflow:hidden;white-space:nowrap;margin-top:68px}
-.marquee span{display:inline-block;animation:marquee 20s linear infinite;font-weight:800}
+@keyframes dance{0%,100%{transform:rotate(-2deg) scale(1)}50%{transform:rotate(2deg) scale(1.08)}}
+@keyframes zoomIn{0%{transform:scale(0.8);opacity:0}100%{transform:scale(1);opacity:1}}
+@keyframes colorChange{0%{background:#0a7a42}50%{background:#ff9800}100%{background:#0a7a42}}
+@keyframes bounceBtn{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes spin{0%{transform:rotate(0deg)}100%{transform:rotate(360deg)}}
+@keyframes slideLeft{0%{transform:translateX(-100px);opacity:0}100%{transform:translateX(0);opacity:1}}
+
+header{position:fixed;top:0;width:100%;z-index:100;display:flex;justify-content:space-between;align-items:center;padding:14px 5%;background:#fff;border-bottom:3px solid #0a7a42}
+.logo{font-family:'Playfair Display',serif;font-size:26px;font-weight:900;color:#0a3d24;animation:slideLeft 1s}.logo span{color:#0a7a42}.logo small{display:block;font-size:10px;letter-spacing:3px;color:#888}
+.wa{background:#25D366;color:#fff;padding:12px 20px;border-radius:30px;text-decoration:none;font-weight:800;animation:bounceBtn 1s infinite}
+.marquee{background:#ff0000;color:#fff;padding:12px;overflow:hidden;white-space:nowrap;margin-top:68px;font-size:16px}
+.marquee span{display:inline-block;animation:leftRight 12s linear infinite;font-weight:900}
 .hero{min-height:88vh;background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.75)),url('https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1200');background-size:cover;background-position:center;display:flex;flex-direction:column;justify-content:center;padding:80px 6%;color:#fff}
-.hero h1{font-family:'Playfair Display',serif;font-size:56px;line-height:1.05;animation:pop .8s}.hero h1 span{background:linear-gradient(90deg,#fff,#ffd700,#fff,#7CFC00);background-size:200% auto;-webkit-background-clip:text;-webkit-text-fill-color:transparent;animation:shine 3s linear infinite}
+.hero h1{font-family:'Playfair Display',serif;font-size:56px;line-height:1.05;animation:zoomIn 1s}.hero h1 span{background:linear-gradient(90deg,#fff,#ffd700,#00ff00,#fff);background-size:200% auto;-webkit-background-clip:text;-webkit-text-fill-color:transparent;animation:shine 2s linear infinite}
 .hero p{margin:20px 0;max-width:650px;font-size:18px;line-height:1.6}
-.btn1{background:#0a7a42;color:#fff;padding:16px 32px;border-radius:30px;text-decoration:none;font-weight:800;display:inline-block;animation:float 2s infinite}.btn2{border:2px solid #fff;color:#fff;padding:16px 30px;border-radius:30px;text-decoration:none;font-weight:700;display:inline-block;margin-left:10px}
+.btn1{background:#0a7a42;color:#fff;padding:16px 32px;border-radius:30px;text-decoration:none;font-weight:800;display:inline-block;animation:dance 1.5s infinite}.btn2{border:2px solid #fff;color:#fff;padding:16px 30px;border-radius:30px;text-decoration:none;font-weight:700;display:inline-block;margin-left:10px;animation:upDown 2s infinite}
 section{padding:55px 5%}
 h2{font-family:'Playfair Display',serif;font-size:36px;color:#0a3d24}h2 span{color:#0a7a42}
-.cat{margin:40px 0 10px;font-family:'Playfair Display',serif;font-size:28px;border-left:6px solid #0a7a42;padding-left:14px;color:#0a3d24}
+.cat{margin:40px 0 10px;font-family:'Playfair Display',serif;font-size:28px;border-left:6px solid #0a7a42;padding-left:14px;color:#0a3d24;animation:slideLeft 1s}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:22px;margin-top:20px}
-.card{background:#fff;border-radius:22px;overflow:hidden;border:1px solid #e0e0e0;transition:0.3s;animation:pop .6s}.card:hover{transform:translateY(-8px);box-shadow:0 15px 30px rgba(10,122,66,.25)}
+.card{background:#fff;border-radius:22px;overflow:hidden;border:2px solid #e0e0e0;animation:zoomIn .6s}.card:hover{transform:translateY(-12px) scale(1.03);box-shadow:0 20px 35px rgba(10,122,66,.35);border-color:#0a7a42}
 .card img{width:100%;height:220px;object-fit:cover}
-.info{padding:18px}.badge{background:#0a7a42;color:#fff;font-size:11px;font-weight:800;padding:6px 12px;border-radius:20px}.badge2{background:#ffd700;color:#000;font-size:11px;font-weight:800;padding:6px 12px;border-radius:20px}
-.info h3{margin:12px 0 5px;font-size:19px}.info p{color:#777;font-size:13px;line-height:1.5}.price{font-size:21px;font-weight:800;color:#0a7a42;margin:10px 0}.old{color:#aaa;text-decoration:line-through;font-size:14px;margin-left:6px}
-.order{display:block;text-align:center;background:#25D366;color:#fff;padding:13px;border-radius:12px;text-decoration:none;font-weight:800}.call{display:block;text-align:center;border:1px solid #0a7a42;color:#0a7a42;padding:11px;border-radius:12px;text-decoration:none;font-weight:700;margin-top:8px}
-.offer{background:linear-gradient(45deg,#0a7a42,#00c853,#ffd700);border-radius:25px;padding:35px;text-align:center;color:#fff;animation:float 3s infinite}
-.contact{background:#fff;border:3px solid #0a7a42;border-radius:25px;padding:40px;text-align:center}
-footer{padding:25px;text-align:center;color:#888;border-top:1px solid #eee}
+.info{padding:18px}.badge{background:#ff0000;color:#fff;font-size:11px;font-weight:800;padding:6px 12px;border-radius:20px;animation:blink 1s infinite;display:inline-block}.badge2{background:#ffd700;color:#000;font-size:11px;font-weight:800;padding:6px 12px;border-radius:20px;animation:dance 2s infinite;display:inline-block}
+.info h3{margin:12px 0 5px;font-size:19px}.info p{color:#777;font-size:13px;line-height:1.5}.price{font-size:23px;font-weight:900;color:#0a7a42;margin:10px 0;animation:blink 2s infinite}.old{color:#aaa;text-decoration:line-through;font-size:14px;margin-left:6px}
+.order{display:block;text-align:center;background:#25D366;color:#fff;padding:13px;border-radius:12px;text-decoration:none;font-weight:800;animation:bounceBtn 2s infinite}.call{display:block;text-align:center;border:1px solid #0a7a42;color:#0a7a42;padding:11px;border-radius:12px;text-decoration:none;font-weight:700;margin-top:8px}
+.offer{background:linear-gradient(45deg,#0a7a42,#ff9800,#0a7a42);background-size:200% 200%;border-radius:25px;padding:35px;text-align:center;color:#fff;animation:upDown 2s infinite, colorChange 3s infinite}
+.contact{background:#fff;border:3px solid #0a7a42;border-radius:25px;padding:40px;text-align:center;animation:upDown 3s infinite}
+footer{padding:25px;text-align:center;color:#888}
+.spin{font-size:30px;display:inline-block;animation:spin 3s linear infinite}
 @media(max-width:700px){.hero h1{font-size:38px}}
 </style>
 </head>
 <body>
-<header><div class="logo">AHMAD <span>ESTATE</span><small>CANAL ROAD • FAISALABAD</small></div><a class="wa" href="https://wa.me/923019485263" target="_blank">WhatsApp</a></header>
+<header><div class="logo">AHMAD <span>ESTATE</span><small>CANAL ROAD • FAISALABAD</small></div><a class="wa" href="https://wa.me/923019485263" target="_blank">WhatsApp 🔥</a></header>
 
-<div class="marquee"><span>🏡 CANAL ROAD FAISALABAD ME PLOT • GHAR • COMMERCIAL 🏡 CASH + INSTALLMENT DONO AVAILABLE 🏡 FREE VISIT KARAIN 🏡 AHMAD ESTATE 🏡</span></div>
+<div class="marquee"><span>🏡 🔥 DHAMAKA OFFER 🔥 CANAL ROAD ME PLOT • GHAR • COMMERCIAL 🏡 FREE VISIT 🏡 AAJ HI CALL KARO 0301-9485263 🏡 🔥</span></div>
 
 <div class="hero">
-<p style="color:#ffd700;letter-spacing:3px;font-weight:800">★ AHMAD ESTATE • CANAL ROAD FAISALABAD ★</p>
+<p style="color:#ffd700;letter-spacing:3px;font-weight:800">★ <span class="spin">⭐</span> AHMAD ESTATE • CANAL ROAD FAISALABAD <span class="spin">⭐</span> ★</p>
 <h1>Plot, Ghar Aur<br><span>Commercial - Sab</span><br>Ek Jagah, Genuine Rate.</h1>
-<p>Canal Road, Jaranwala Road, Samundri Road, Satiana Road - Har Society Me Plot Available Hai. File Clear, Registry Clear, Koi Fraud Nahi. Pehle Visit Karein, Phir Faisla Karein.</p>
-<br><div><a class="btn1" href="#plots">Plots Dekhein 🏡</a><a class="btn2" href="https://wa.me/923019485263">Call 0301-9485263</a></div>
+<p>Canal Road, Jaranwala Road, Samundri Road - Har Society Me Plot Available Hai. File Clear, Registry Clear, Koi Fraud Nahi.</p>
+<br><div><a class="btn1" href="#plots">Plots Dekhein 🏡</a><a class="btn2" href="https://wa.me/923019485263">Call 0301-9485263 📞</a></div>
 </div>
 
 <section id="plots">
-<h2>Ahmad Estate <span>Hot Deals - 12 Properties</span></h2>
-<p style="color:#888">Sab Properties Genuine Hain - Registry / Intqaal Clear - Visit FREE Hai</p>
+<h2>Ahmad Estate <span>Hot Deals - 12 Properties 🔥</span></h2>
+<p style="color:#888">Sab Properties Genuine Hain - Visit FREE Hai - Ab Animation Dekho!</p>
 
-<div class="offer"><h2 style="color:#fff">🎉 OFFER - Aaj Visit Karne Par Registry FREE 🎉</h2><p style="margin:10px 0">Canal Road Wale Plots Par Special Discount - Sirf Is Hafte</p><a href="https://wa.me/923019485263?text=Mujhe Ahmad Estate ka Offer chahiye" style="background:#fff;color:#0a7a42;padding:14px 28px;border-radius:30px;text-decoration:none;font-weight:800;display:inline-block">Offer Hasil Karein →</a></div>
+<div class="offer"><h2 style="color:#fff">🎉 OFFER - Aaj Visit Karne Par Registry FREE 🎉</h2><p style="margin:10px 0">Ye Box Upar Neeche Hil Raha Hai - Yehi Animation Hai!</p><a href="https://wa.me/923019485263?text=Mujhe Offer chahiye" style="background:#fff;color:#0a7a42;padding:14px 28px;border-radius:30px;text-decoration:none;font-weight:800;display:inline-block;animation:dance 1s infinite">Offer Hasil Karein →</a></div>
 
 <h3 class="cat">🏡 Plots - Canal Road & City</h3><div class="grid">
-<div class="card"><img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=800"><div class="info"><span class="badge">HOT DEAL</span><h3>5 Marla Plot - Canal Road</h3><p>📍 Canal Road, Faisalabad • Gated Society • Gas Bijli Pani • Ready Possession</p><div class="price">Rs. 45,00,000 <span class="old">Rs. 52,00,000</span></div><a class="order" href="https://wa.me/923019485263?text=Mujhe Canal Road 5 Marla Plot chahiye" target="_blank">WhatsApp Par Detail Mangwain</a><a class="call" href="tel:03019485263">📞 Call 0301-9485263</a></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=800"><div class="info"><span class="badge">NEW</span><h3>10 Marla Plot - Citi Housing</h3><p>📍 Citi Housing Faisalabad • Park Facing • All Dues Clear</p><div class="price">Rs. 1,15,00,000 <span class="old">Rs. 1,30,00,000</span></div><a class="order" href="https://wa.me/923019485263?text=Mujhe Citi Housing 10 Marla Plot chahiye" target="_blank">WhatsApp Par Detail Mangwain</a><a class="call" href="tel:03019485263">📞 Call 0301-9485263</a></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=800"><div class="info"><span class="badge2">INSTALLMENT</span><h3>3 Marla Plot - Installment Par</h3><p>📍 Samundri Road • 3 Saal Installment • Booking Sirf 3 Lakh Se</p><div class="price">Rs. 18,00,000 <span class="old">Rs. 22,00,000</span></div><a class="order" href="https://wa.me/923019485263?text=Mujhe 3 Marla Installment Plot chahiye" target="_blank">WhatsApp Par Detail Mangwain</a><a class="call" href="tel:03019485263">📞 Call 0301-9485263</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=800"><div class="info"><span class="badge">🔥 HOT DEAL - BLINK KAREGA</span><h3>5 Marla Plot - Canal Road</h3><p>📍 Canal Road, Faisalabad • Gated Society • Gas Bijli Pani</p><div class="price">Rs. 45,00,000 <span class="old">Rs. 52,00,000</span></div><a class="order" href="https://wa.me/923019485263?text=Mujhe 5 Marla Plot chahiye" target="_blank">WhatsApp Par Detail Mangwain</a><a class="call" href="tel:03019485263">📞 Call 0301-9485263</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=800"><div class="info"><span class="badge2">NEW - NACHEGA</span><h3>10 Marla Plot - Citi Housing</h3><p>📍 Citi Housing Faisalabad • Park Facing • All Dues Clear</p><div class="price">Rs. 1,15,00,000 <span class="old">Rs. 1,30,00,000</span></div><a class="order" href="https://wa.me/923019485263?text=Mujhe Citi Housing Plot chahiye" target="_blank">WhatsApp Par Detail Mangwain</a><a class="call" href="tel:03019485263">📞 Call 0301-9485263</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=800"><div class="info"><span class="badge2">INSTALLMENT</span><h3>3 Marla Plot - Installment Par</h3><p>📍 Samundri Road • 3 Saal Installment • Booking 3 Lakh Se</p><div class="price">Rs. 18,00,000 <span class="old">Rs. 22,00,000</span></div><a class="order" href="https://wa.me/923019485263?text=Mujhe 3 Marla Plot chahiye" target="_blank">WhatsApp Par Detail Mangwain</a><a class="call" href="tel:03019485263">📞 Call 0301-9485263</a></div></div>
 <div class="card"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800"><div class="info"><span class="badge">URGENT SALE</span><h3>1 Kanal Plot - Jaranwala Road</h3><p>📍 Jaranwala Road • Corner • Main Road • Investor Rate</p><div class="price">Rs. 2,40,00,000 <span class="old">Rs. 2,80,00,000</span></div><a class="order" href="https://wa.me/923019485263?text=Mujhe 1 Kanal Plot chahiye" target="_blank">WhatsApp Par Detail Mangwain</a><a class="call" href="tel:03019485263">📞 Call 0301-9485263</a></div></div>
 </div>
 
 <h3 class="cat">🏠 Ghar / Houses - Ready To Move</h3><div class="grid">
-<div class="card"><img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800"><div class="info"><span class="badge2">READY HOUSE</span><h3>5 Marla Brand New Ghar - Canal Road</h3><p>4 Bed • 4 Bath • Spanish Design • Gas + Solar • Ready</p><div class="price">Rs. 2,25,00,000 <span class="old">Rs. 2,55,00,000</span></div><a class="order" href="https://wa.me/923019485263?text=Mujhe 5 Marla Ghar chahiye" target="_blank">WhatsApp Par Video Mangwain</a><a class="call" href="tel:03019485263">📞 Call 0301-9485263</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800"><div class="info"><span class="badge2">READY HOUSE</span><h3>5 Marla Brand New Ghar - Canal Road</h3><p>4 Bed • 4 Bath • Spanish Design • Gas + Solar</p><div class="price">Rs. 2,25,00,000 <span class="old">Rs. 2,55,00,000</span></div><a class="order" href="https://wa.me/923019485263?text=Mujhe 5 Marla Ghar chahiye" target="_blank">WhatsApp Par Video Mangwain</a><a class="call" href="tel:03019485263">📞 Call 0301-9485263</a></div></div>
 <div class="card"><img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=800"><div class="info"><span class="badge">NEW</span><h3>10 Marla Ghar - Madina Town</h3><p>5 Bed • Drawing • Double Unit • A+ Construction</p><div class="price">Rs. 4,10,00,000 <span class="old">Rs. 4,50,00,000</span></div><a class="order" href="https://wa.me/923019485263?text=Mujhe Madina Town Ghar chahiye" target="_blank">WhatsApp Par Video Mangwain</a><a class="call" href="tel:03019485263">📞 Call 0301-9485263</a></div></div>
 <div class="card"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800"><div class="info"><span class="badge2">INSTALLMENT</span><h3>3 Marla Ghar - Satiana Road</h3><p>3 Bed • Installment Par • 2 Saal Plan • New</p><div class="price">Rs. 95,00,000 <span class="old">Rs. 1,10,00,000</span></div><a class="order" href="https://wa.me/923019485263?text=Mujhe 3 Marla Ghar chahiye" target="_blank">WhatsApp Par Video Mangwain</a><a class="call" href="tel:03019485263">📞 Call 0301-9485263</a></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=800"><div class="info"><span class="badge">LUXURY</span><h3>1 Kanal Kothi - Canal Road</h3><p>6 Bed • Swimming Pool • Home Theatre • Luxury</p><div class="price">Rs. 9,50,00,000 <span class="old">Rs. 11,00,00,000</span></div><a class="order" href="https://wa.me/923019485263?text=Mujhe 1 Kanal Kothi chahiye" target="_blank">WhatsApp Par Video Mangwain</a><a class="call" href="tel:03019485263">📞 Call 0301-9485263</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=800"><div class="info"><span class="badge">LUXURY</span><h3>1 Kanal Kothi - Canal Road</h3><p>6 Bed • Swimming Pool • Home Theatre • Luxury</p><div class="price">Rs. 9,50,00,000 <span class="old">Rs. 11,00,00,000</span></div><a class="order" href="https://wa.me/923019485263?text=Mujhe Kothi chahiye" target="_blank">WhatsApp Par Video Mangwain</a><a class="call" href="tel:03019485263">📞 Call 0301-9485263</a></div></div>
 </div>
 
 <h3 class="cat">🏪 Commercial - Shop / Plaza / Office</h3><div class="grid">
-<div class="card"><img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800"><div class="info"><span class="badge">COMMERCIAL</span><h3>Shop - Main Canal Road</h3><p>Main Road • 10x20 • Rent 1 Lakh / Month • Best Location</p><div class="price">Rs. 1,80,00,000 <span class="old">Rs. 2,00,00,000</span></div><a class="order" href="https://wa.me/923019485263?text=Mujhe Canal Road Shop chahiye" target="_blank">WhatsApp Par Detail Mangwain</a><a class="call" href="tel:03019485263">📞 Call 0301-9485263</a></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800"><div class="info"><span class="badge2">PLAZA</span><h3>Commercial Plaza - Jinnah Colony</h3><p>4 Floor • 8 Shops • Full Rent Income • Investor Deal</p><div class="price">Rs. 6,50,00,000 <span class="old">Rs. 7,20,00,000</span></div><a class="order" href="https://wa.me/923019485263?text=Mujhe Plaza chahiye" target="_blank">WhatsApp Par Detail Mangwain</a><a class="call" href="tel:03019485263">📞 Call 0301-9485263</a></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=800"><div class="info"><span class="badge">OFFICE</span><h3>Office - Kohinoor City</h3><p>2nd Floor • Furnished • Lift • Parking • Ready</p><div class="price">Rs. 85,00,000 <span class="old">Rs. 95,00,000</span></div><a class="order" href="https://wa.me/923019485263?text=Mujhe Kohinoor Office chahiye" target="_blank">WhatsApp Par Detail Mangwain</a><a class="call" href="tel:03019485263">📞 Call 0301-9485263</a></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800"><div class="info"><span class="badge2">FILE</span><h3>File - 【entity-FDA¦canonical_name=FDA】 City Faisalabad</h3><p>5 Marla File • All Dues Clear • Transfer Ready</p><div class="price">Rs. 32,00,000 <span class="old">Rs. 38,00,000</span></div><a class="order" href="https://wa.me/923019485263?text=Mujhe 【entity-FDA¦canonical_name=FDA】 City File chahiye" target="_blank">WhatsApp Par Detail Mangwain</a><a class="call" href="tel:03019485263">📞 Call 0301-9485263</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800"><div class="info"><span class="badge">COMMERCIAL</span><h3>Shop - Main Canal Road</h3><p>Main Road • 10x20 • Rent 1 Lakh / Month</p><div class="price">Rs. 1,80,00,000 <span class="old">Rs. 2,00,00,000</span></div><a class="order" href="https://wa.me/923019485263?text=Mujhe Shop chahiye" target="_blank">WhatsApp Par Detail Mangwain</a><a class="call" href="tel:03019485263">📞 Call 0301-9485263</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800"><div class="info"><span class="badge2">PLAZA</span><h3>Commercial Plaza - Jinnah Colony</h3><p>4 Floor • 8 Shops • Full Rent Income</p><div class="price">Rs. 6,50,00,000 <span class="old">Rs. 7,20,00,000</span></div><a class="order" href="https://wa.me/923019485263?text=Mujhe Plaza chahiye" target="_blank">WhatsApp Par Detail Mangwain</a><a class="call" href="tel:03019485263">📞 Call 0301-9485263</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=800"><div class="info"><span class="badge">OFFICE</span><h3>Office - Kohinoor City</h3><p>2nd Floor • Furnished • Lift • Parking</p><div class="price">Rs. 85,00,000 <span class="old">Rs. 95,00,000</span></div><a class="order" href="https://wa.me/923019485263?text=Mujhe Office chahiye" target="_blank">WhatsApp Par Detail Mangwain</a><a class="call" href="tel:03019485263">📞 Call 0301-9485263</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800"><div class="info"><span class="badge2">FILE</span><h3>File - FDA City Faisalabad</h3><p>5 Marla File • All Dues Clear • Transfer Ready</p><div class="price">Rs. 32,00,000 <span class="old">Rs. 38,00,000</span></div><a class="order" href="https://wa.me/923019485263?text=Mujhe FDA File chahiye" target="_blank">WhatsApp Par Detail Mangwain</a><a class="call" href="tel:03019485263">📞 Call 0301-9485263</a></div></div>
 </div>
 
 </section>
 
-<section><div class="contact"><h2>Visit <span>Ahmad Estate</span></h2><p style="color:#666;margin:14px 0">📍 Canal Road, Faisalabad | Rozana 9 AM - 9 PM | FREE Visit + FREE Mashwara</p><h3 style="font-size:30px;color:#0a7a42">📞 0301-9485263</h3><br><a class="wa" style="display:inline-block;padding:16px 32px;font-size:18px" href="https://wa.me/923019485263?text=Assalam-o-Alaikum Ahmad Bhai, Mujhe Plot / Ghar Lena Hai" target="_blank">WhatsApp Par Baat Karein</a><p style="margin-top:15px;color:#888;font-size:13px">Registry Clear • Intqaal Clear • No Fraud • 100% Genuine</p></div></section>
+<section><div class="contact"><h2>Visit <span>Ahmad Estate</span></h2><p style="color:#666;margin:14px 0">📍 Canal Road, Faisalabad | Rozana 9 AM - 9 PM | FREE Visit</p><h3 style="font-size:30px;color:#0a7a42">📞 0301-9485263</h3><br><a class="wa" style="display:inline-block;padding:16px 32px;font-size:18px" href="https://wa.me/923019485263?text=Assalam-o-Alaikum Ahmad Bhai, Mujhe Plot Lena Hai" target="_blank">WhatsApp Par Baat Karein</a></div></section>
 <footer>© 2026 AHMAD ESTATE - Canal Road, Faisalabad | 0301-9485263</footer>
 </body>
-</html> 
+</html>
