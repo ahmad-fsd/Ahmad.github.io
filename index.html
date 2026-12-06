@@ -6,35 +6,49 @@
 <title>AHMAD ESTATE - Canal Road Faisalabad</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
-body{background:#e8f5e9;padding-bottom:70px}
-.topbar{background:#1b5e20;color:#fff;text-align:center;padding:10px;font-weight:800;font-size:14px;position:sticky;top:0;z-index:100}
-header{background:#fff;padding:15px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:35px;z-index:99;box-shadow:0 2px 10px rgba(0,0,0,.1)}
-.logo{font-size:30px;font-weight:900;color:#1b3a1b;line-height:1}.logo span{color:#2e7d32}.logo small{font-size:11px;letter-spacing:3px;color:#777}
-.wa-btn{background:#25D366;color:#fff;padding:12px 22px;border-radius:30px;text-decoration:none;font-weight:800}
-.hero{background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),url('https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=900');background-size:cover;background-position:center;color:#fff;padding:50px 20px;text-align:center}
-.hero h1{font-size:38px;line-height:1.2}.hero h1 span{color:#81c784}
+body{background:#e8f5e9;padding-bottom:75px;overflow-x:hidden}
+
+/* ANIMATIONS */
+@keyframes marquee{0%{transform:translateX(100%)}100%{transform:translateX(-100%)}}
+@keyframes pulse{0%{transform:scale(1);box-shadow:0 0 0 0 rgba(37,211,102,.6)}70%{transform:scale(1.05);box-shadow:0 0 0 15px rgba(37,211,102,0)}100%{transform:scale(1)}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@keyframes slideUp{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
+@keyframes shine{0%{background-position:-200px}100%{background-position:200px}}
+@keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes glow{0%,100%{box-shadow:0 0 10px #2e7d32}50%{box-shadow:0 0 25px #2e7d32}}
+
+.topbar{background:#1b5e20;color:#fff;padding:10px;overflow:hidden;white-space:nowrap;position:sticky;top:0;z-index:100}
+.topbar span{display:inline-block;animation:marquee 12s linear infinite;font-weight:800;font-size:14px}
+header{background:#fff;padding:15px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:35px;z-index:99;box-shadow:0 2px 10px rgba(0,0,0,.1);animation:slideUp .6s}
+.logo{font-size:30px;font-weight:900;color:#1b3a1b;line-height:1;animation:float 3s ease-in-out infinite}.logo span{color:#2e7d32}.logo small{font-size:11px;letter-spacing:3px;color:#777}
+.wa-btn{background:#25D366;color:#fff;padding:12px 22px;border-radius:30px;text-decoration:none;font-weight:800;animation:pulse 2s infinite}
+.hero{background:linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),url('https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=900');background-size:cover;background-position:center;color:#fff;padding:55px 20px;text-align:center;animation:slideUp .8s}
+.hero h1{font-size:40px;line-height:1.2;animation:float 3s ease-in-out infinite}.hero h1 span{color:#81c784}
 .hero p{margin:15px 0;font-size:16px}
-.hero-btn{display:inline-block;background:#2e7d32;color:#fff;padding:15px 30px;border-radius:30px;text-decoration:none;font-weight:900;margin:5px}
-.hero-btn2{display:inline-block;background:#fff;color:#000;padding:15px 30px;border-radius:30px;text-decoration:none;font-weight:900;margin:5px}
+.hero-btn{display:inline-block;background:linear-gradient(90deg,#2e7d32,#43a047,#2e7d32);background-size:200px;color:#fff;padding:16px 32px;border-radius:30px;text-decoration:none;font-weight:900;margin:5px;animation:shine 2s linear infinite, pulse 2s infinite}
+.hero-btn2{display:inline-block;background:#fff;color:#000;padding:16px 30px;border-radius:30px;text-decoration:none;font-weight:900;margin:5px}
 .section{padding:20px 15px}
-.section h2{font-size:26px;color:#1b5e20;margin-bottom:15px;text-align:center}
-.card{background:#fff;border-radius:15px;overflow:hidden;margin-bottom:18px;box-shadow:0 2px 10px rgba(0,0,0,.1)}
+.section h2{font-size:26px;color:#1b5e20;margin-bottom:15px;text-align:center;animation:slideUp .8s}
+.card{background:#fff;border-radius:15px;overflow:hidden;margin-bottom:18px;box-shadow:0 2px 10px rgba(0,0,0,.1);animation:slideUp .8s;transition:.3s}
+.card:active{transform:scale(.97)}
 .card img{width:100%;height:190px;object-fit:cover}
 .card-body{padding:15px}.card-body h3{font-size:19px}.card-body p{color:#666;margin:8px 0;font-size:14px}.price{color:#2e7d32;font-size:20px;font-weight:900}
-.form-box{background:#fff;margin:15px;border:2px solid #2e7d32;border-radius:15px;padding:20px}
+.badge{display:inline-block;background:#ff9800;color:#fff;padding:5px 12px;border-radius:20px;font-size:12px;font-weight:800;margin-bottom:8px;animation:bounce 2s infinite}
+.form-box{background:#fff;margin:15px;border:2px solid #2e7d32;border-radius:15px;padding:20px;animation:glow 2.5s infinite}
 .form-box label{display:block;font-weight:800;color:#1b5e20;margin:15px 0 7px;font-size:16px}
-.form-box input,.form-box select{width:100%;padding:15px;border:2px solid #ddd;border-radius:12px;font-size:17px;background:#f9f9f9;outline:none}
-.form-box input:focus,.form-box select:focus{border-color:#2e7d32;background:#fff}
-.submit-btn{width:100%;background:#2e7d32;color:#fff;border:none;padding:18px;border-radius:12px;font-size:19px;font-weight:900;margin-top:20px}
-.contact{background:#1b5e20;color:#fff;margin:15px;border-radius:15px;padding:25px;text-align:center}
+.form-box input,.form-box select{width:100%;padding:15px;border:2px solid #ddd;border-radius:12px;font-size:17px;background:#f9f9f9;outline:none;transition:.3s}
+.form-box input:focus,.form-box select:focus{border-color:#2e7d32;background:#fff;transform:scale(1.02)}
+.submit-btn{width:100%;background:#2e7d32;color:#fff;border:none;padding:18px;border-radius:12px;font-size:19px;font-weight:900;margin-top:20px;animation:pulse 2s infinite}
+.contact{background:#1b5e20;color:#fff;margin:15px;border-radius:15px;padding:25px;text-align:center;animation:slideUp .8s}
+.float-wa{position:fixed;right:15px;bottom:85px;background:#25D366;color:#fff;width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:30px;text-decoration:none;z-index:200;animation:bounce 1.5s infinite;box-shadow:0 5px 20px rgba(0,0,0,.3)}
 .bottom-bar{position:fixed;bottom:0;left:0;right:0;display:flex;z-index:100}
 .bottom-bar a{flex:1;text-align:center;padding:15px 5px;color:#fff;text-decoration:none;font-weight:900;font-size:16px}
-.call-btn{background:#d32f2f}.wa-bottom{background:#25D366}
+.call-btn{background:#d32f2f}.wa-bottom{background:#25D366;animation:pulse 2s infinite}
 </style>
 </head>
 <body>
 
-<div class="topbar">AHMAD ESTATE - CALL KARO: 0301-9485263 - FREE VISIT</div>
+<div class="topbar"><span>🔥 AHMAD ESTATE - CALL KARO: 0301-9485263 - FREE VISIT - CANAL ROAD FAISALABAD 🔥 AHMAD ESTATE - CALL KARO: 0301-9485263 - FREE VISIT 🔥</span></div>
 
 <header>
 <div class="logo">AHMAD <span>ESTATE</span><br><small>CANAL ROAD • FAISALABAD</small></div>
@@ -42,17 +56,17 @@ header{background:#fff;padding:15px;display:flex;justify-content:space-between;a
 </header>
 
 <div class="hero">
-<h1>Plot Book Karo<br><span>FREE VISIT</span></h1>
+<h1>Plot Book Karo<br><span>✨ FREE VISIT ✨</span></h1>
 <p>Canal Road Faisalabad - 3 Marla, 5 Marla, 10 Marla Plot - Aaj Hi Visit Karo</p>
-<a class="hero-btn" href="#form">Book Karo →</a>
-<a class="hero-btn2" href="tel:03019485263">Call 0301-9485263</a>
+<a class="hero-btn" href="#form">Book Karo →</a><br>
+<a class="hero-btn2" href="tel:03019485263">📞 Call 0301-9485263</a>
 </div>
 
 <div class="section">
-<h2>Hot Plots - For Sale</h2>
-<div class="card"><img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=800"><div class="card-body"><h3>5 Marla Plot - Canal Road</h3><p>Registry / Intqal - Ready Possession - Gas, Bijli, Pani</p><div class="price">Rs. 45 Lakh</div></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=800"><div class="card-body"><h3>10 Marla Plot - Madina Town</h3><p>Corner Plot - Park Facing - Best Location</p><div class="price">Rs. 95 Lakh</div></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800"><div class="card-body"><h3>3 Marla Plot - Peoples Colony</h3><p>Budget Plot - Ideal For Ghar</p><div class="price">Rs. 28 Lakh</div></div></div>
+<h2>🔥 Hot Plots - For Sale 🔥</h2>
+<div class="card"><img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=800"><div class="card-body"><span class="badge">HOT 🔥</span><h3>5 Marla Plot - Canal Road</h3><p>Registry / Intqal - Ready Possession - Gas, Bijli, Pani</p><div class="price">Rs. 45 Lakh</div></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=800"><div class="card-body"><span class="badge">NEW ✨</span><h3>10 Marla Plot - Madina Town</h3><p>Corner Plot - Park Facing - Best Location</p><div class="price">Rs. 95 Lakh</div></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800"><div class="card-body"><span class="badge">BUDGET 💰</span><h3>3 Marla Plot - Peoples Colony</h3><p>Budget Plot - Ideal For Ghar</p><div class="price">Rs. 28 Lakh</div></div></div>
 </div>
 
 <div class="form-box" id="form">
@@ -77,6 +91,8 @@ header{background:#fff;padding:15px;display:flex;justify-content:space-between;a
 </div>
 
 <div class="contact"><h2>Visit Ahmad Estate</h2><p style="margin:12px 0">📍 Canal Road, Faisalabad | Rozana 10 AM - 10 PM</p><h3 style="font-size:28px">📞 0301-9485263</h3></div>
+
+<a class="float-wa" href="https://wa.me/923019485263" target="_blank">💬</a>
 
 <div class="bottom-bar">
 <a class="call-btn" href="tel:03019485263">📞 CALL: 0301-9485263</a>
