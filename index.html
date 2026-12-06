@@ -1,21 +1,68 @@
  <!DOCTYPE html>
-<html>
+<html lang="ur">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AHMAD ESTATE - Auto Animation</title>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<title>Ahmad Estate - Faisalabad</title>
 <style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:'Inter',sans-serif}
-body{background:#0b0b0b;color:#fff;overflow-x:hidden}
-header{position:fixed;top:0;width:100%;z-index:100;display:flex;justify-content:space-between;align-items:center;padding:15px 5%;background:#000;border-bottom:1px solid #c9a227}
-.logo{font-family:'Playfair Display',serif;font-size:26px;font-weight:900}.logo span{color:#c9a227}.logo small{display:block;font-size:10px;letter-spacing:4px;color:#aaa}
-.wa{background:#25D366;color:#fff;padding:12px 22px;border-radius:30px;text-decoration:none;font-weight:800;animation:btnPulse 1.5s infinite}
-.hero{min-height:88vh;background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.92)),url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200');background-size:cover;background-position:center;display:flex;flex-direction:column;justify-content:center;padding:110px 6% 60px}
-.hero h1{font-family:'Playfair Display',serif;font-size:56px;line-height:1.05;animation:slideUp 1s ease}.hero h1 span{color:#c9a227}
-.hero p{margin:20px 0;color:#ddd;max-width:650px;font-size:18px;line-height:1.6}
-.btn1{background:#c9a227;color:#000;padding:16px 30px;border-radius:30px;text-decoration:none;font-weight:800;display:inline-block;animation:btnPulse 2s infinite}
-.btn2{border:1px solid #fff;color:#fff;padding:16px 30px;border-radius:30px;text-decoration:none;font-weight:700;display:inline-block;margin-left:10px}
-section{padding:60px 5%}
-h2{font-family:'Playfair Display',serif;font-size:36px;margin-bottom:10px}h2 span{color:#c9a227}
-.cat{margin:40px 0 10px;font-family:'Playfair Display',serif;font-size:28px;border-left:5px solid #c9a227;padding-left:15px}
+body{font-family:Arial;background:#eef2ee;margin:0;padding:0}
+.header{background:#0a8a4a;color:white;text-align:center;padding:25px 15px}
+.header h1{font-size:32px;margin:0}
+.header p{font-size:17px}
+.badge{background:white;color:#0a8a4a;padding:8px 15px;border-radius:20px;font-weight:bold;display:inline-block;margin-top:10px}
+.hero-img{width:100%;height:200px;object-fit:cover;display:block}
+.box{background:white;margin:15px;padding:15px;border-radius:15px;box-shadow:0 2px 8px #ccc}
+.box h2{color:#0a6b3a}
+.deal{display:flex;gap:10px;align-items:center;border-bottom:1px solid #eee;padding:10px 0}
+.deal img{width:70px;height:70px;object-fit:cover;border-radius:10px}
+.deal b{flex:1}
+.price{color:#0a6b3a;font-weight:bold}
+input,select{width:100%;padding:12px;margin:8px 0;border:1px solid #ccc;border-radius:10px;box-sizing:border-box}
+button{width:100%;background:#25D366;color:white;border:none;padding:14px;border-radius:10px;font-size:18px;font-weight:bold}
+</style>
+</head>
+<body>
+
+<div class="header">
+<h1>🏡 Ahmad Estate</h1>
+<p>Faisalabad ka Bharosemand Property Dealer</p>
+<div class="badge">✅ 100% Verified Plots & Ghar</div>
+</div>
+
+<img class="hero-img" src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&q=80" alt="Property">
+
+<div class="box">
+<h2>🔥 Aaj ki Best Deals</h2>
+
+<div class="deal">
+<img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=200&q=80">
+<b>5 Marla Plot - Eden Garden</b><span class="price">45 Lakh</span>
+</div>
+
+<div class="deal">
+<img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=200&q=80">
+<b>10 Marla Ghar - Madina Town</b><span class="price">1.8 Crore</span>
+</div>
+
+<div class="deal">
+<img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=200&q=80">
+<b>1 Kanal Plot - Citi Housing</b><span class="price">1.2 Crore</span>
+</div>
+
+<div class="deal">
+<img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=200&q=80">
+<b>Shop - D-Ground</b><span class="price">85 Lakh</span>
+</div>
+</div>
+
+<div class="box">
+<h2>📝 Plot Ki Price Maloom Karain</h2>
+<select><option>Area Chunain</option><option>Eden Garden</option><option>Madina Town</option><option>Citi Housing</option><option>D-Ground</option></select>
+<select><option>Size Chunain</option><option>5 Marla</option><option>10 Marla</option><option>1 Kanal</option></select>
+<input type="text" placeholder="Apna Naam Likhen">
+<input type="text" placeholder="WhatsApp Number - 03xx-xxxxxxx">
+<button>WhatsApp Par Price Mangwain</button>
+</div>
+
+</body>
+</html>
