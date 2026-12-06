@@ -14,72 +14,70 @@ body{font-family:Arial;background:#eef2ee;margin:0;padding:0;overflow-x:hidden}
 .header p{font-size:17px}
 .badge{background:white;color:#0a8a4a;padding:8px 15px;border-radius:20px;font-weight:bold;display:inline-block;margin-top:10px;animation:bounce 2s infinite}
 @keyframes bounce{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}
+.call-btn{display:inline-block;background:#ffcc00;color:#000;padding:10px 20px;border-radius:25px;font-weight:bold;text-decoration:none;margin-top:12px;font-size:18px;animation:bounce 2s infinite}
 .hero-img{width:100%;height:210px;object-fit:cover;display:block;animation:fadeIn 1.2s ease}
 @keyframes fadeIn{from{opacity:0}to{opacity:1}}
 .box{background:white;margin:15px;padding:15px;border-radius:15px;box-shadow:0 4px 15px #ccc;animation:slideUp 0.8s ease}
 @keyframes slideUp{from{transform:translateY(40px);opacity:0}to{transform:translateY(0);opacity:1}}
 .box h2{color:#0a6b3a}
-.deal{display:flex;gap:10px;align-items:center;border-bottom:1px solid #eee;padding:10px 0;animation:slideUp 0.9s ease;transition:0.3s}
-.deal:active{transform:scale(0.97);background:#f0fff5}
-.deal img{width:75px;height:75px;object-fit:cover;border-radius:12px;transition:0.3s}
-.deal img:active{transform:scale(1.1)}
+.deal{display:flex;gap:10px;align-items:center;border-bottom:1px solid #eee;padding:10px 0;animation:slideUp 0.9s ease}
+.deal img{width:75px;height:75px;object-fit:cover;border-radius:12px}
 .deal b{flex:1}
-.price{color:#0a6b3a;font-weight:bold;background:#e6f9ee;padding:5px 8px;border-radius:8px;animation:pulse 2s infinite}
+.price{color:#0a6b3a;font-weight:bold;background:#e6f9ee;padding:5px 8px;border-radius:8px;animation:pulse 2s infinite;display:inline-block}
 @keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.05)}}
-input,select{width:100%;padding:12px;margin:8px 0;border:1px solid #ccc;border-radius:10px;transition:0.3s}
-input:focus,select:focus{border-color:#0a8a4a;transform:scale(1.02);outline:none;box-shadow:0 0 10px #a5e8c0}
-button{width:100%;background:#25D366;color:white;border:none;padding:14px;border-radius:12px;font-size:18px;font-weight:bold;animation:btnPulse 1.5s infinite;box-shadow:0 5px 15px #25d36688}
+input,select{width:100%;padding:12px;margin:8px 0;border:1px solid #ccc;border-radius:10px}
+input:focus,select:focus{border-color:#0a8a4a;outline:none;box-shadow:0 0 10px #a5e8c0}
+button{width:100%;background:#25D366;color:white;border:none;padding:14px;border-radius:12px;font-size:18px;font-weight:bold;animation:btnPulse 1.5s infinite;box-shadow:0 5px 15px #25d36688;cursor:pointer}
 @keyframes btnPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.03)}}
-button:active{transform:scale(0.96)}
 .marquee{background:#ffcc00;color:#000;text-align:center;padding:8px;font-weight:bold;overflow:hidden;white-space:nowrap}
 .marquee span{display:inline-block;animation:scroll 12s linear infinite}
 @keyframes scroll{from{transform:translateX(100%)}to{transform:translateX(-100%)}}
+.footer{text-align:center;padding:15px;color:#555;font-size:14px}
 </style>
 </head>
 <body>
 
-<div class="marquee"><span>🔥 EDEN GARDEN ME 5 MARLA SIRF 45 LAKH 🔥 MADINA TOWN ME GHAR READY 🔥 CITI HOUSING ME PLOT 🔥</span></div>
+<div class="marquee"><span>🔥 EDEN GARDEN ME 5 MARLA SIRF 45 LAKH 🔥 MADINA TOWN ME GHAR READY 🔥 CITI HOUSING ME PLOT 🔥 CALL NOW 0301-9485263 🔥</span></div>
 
 <div class="header">
 <h1>🏡 Ahmad Estate</h1>
 <p>Faisalabad ka Bharosemand Property Dealer</p>
-<div class="badge">✅ 100% Verified Plots & Ghar</div>
+<div class="badge">✅ 100% Verified Plots & Ghar</div><br>
+<a class="call-btn" href="tel:03019485263">📞 Call Now - 0301-9485263</a>
 </div>
 
 <img class="hero-img" src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&q=80">
 
 <div class="box">
 <h2>🔥 Aaj ki Best Deals</h2>
-
-<div class="deal">
-<img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=200&q=80">
-<b>5 Marla Plot - Eden Garden</b><span class="price">45 Lakh</span>
-</div>
-
-<div class="deal">
-<img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=200&q=80">
-<b>10 Marla Ghar - Madina Town</b><span class="price">1.8 Crore</span>
-</div>
-
-<div class="deal">
-<img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=200&q=80">
-<b>1 Kanal Plot - Citi Housing</b><span class="price">1.2 Crore</span>
-</div>
-
-<div class="deal">
-<img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=200&q=80">
-<b>Shop - D-Ground</b><span class="price">85 Lakh</span>
-</div>
+<div class="deal"><img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=200&q=80"><b>5 Marla Plot - Eden Garden</b><span class="price">45 Lakh</span></div>
+<div class="deal"><img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=200&q=80"><b>10 Marla Ghar - Madina Town</b><span class="price">1.8 Crore</span></div>
+<div class="deal"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=200&q=80"><b>1 Kanal Plot - Citi Housing</b><span class="price">1.2 Crore</span></div>
+<div class="deal"><img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=200&q=80"><b>Shop - D-Ground</b><span class="price">85 Lakh</span></div>
 </div>
 
 <div class="box">
 <h2>📝 Plot Ki Price Maloom Karain</h2>
-<select><option>Area Chunain</option><option>Eden Garden</option><option>Madina Town</option><option>Citi Housing</option><option>D-Ground</option></select>
-<select><option>Size Chunain</option><option>5 Marla</option><option>10 Marla</option><option>1 Kanal</option></select>
-<input type="text" placeholder="Apna Naam Likhen">
-<input type="text" placeholder="WhatsApp Number - 03xx-xxxxxxx">
-<button>WhatsApp Par Price Mangwain 📲</button>
+<select id="area"><option>Eden Garden</option><option>Madina Town</option><option>Citi Housing</option><option>D-Ground</option></select>
+<select id="size"><option>5 Marla</option><option>10 Marla</option><option>1 Kanal</option></select>
+<input id="naam" type="text" placeholder="Apna Naam Likhen">
+<input id="cnum" type="text" placeholder="Apna WhatsApp Number - 03xx-xxxxxxx">
+<button onclick="sendWA()">WhatsApp Par Price Mangwain 📲</button>
+<p style="text-align:center;font-size:13px;color:#777">Ya direct call karain: <b>0301-9485263</b></p>
 </div>
+
+<div class="footer">© Ahmad Estate - Faisalabad | 📞 0301-9485263</div>
+
+<script>
+function sendWA(){
+var area=document.getElementById('area').value;
+var size=document.getElementById('size').value;
+var naam=document.getElementById('naam').value || 'Customer';
+var cnum=document.getElementById('cnum').value || 'Number nahi diya';
+var msg="Salam Ahmad Estate! Mera naam "+naam+" hai. Mujhe "+area+" me "+size+" ki price chahiye. Mera number: "+cnum;
+window.open("https://wa.me/923019485263?text="+encodeURIComponent(msg),"_blank");
+}
+</script>
 
 </body>
 </html> 
