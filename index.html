@@ -1,4 +1,4 @@
- <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="ur">
 <head>
 <meta charset="UTF-8">
@@ -11,6 +11,10 @@ body{background:#f1f1f1}
 @keyframes fadeUp{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:translateY(0)}}
 @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.5)}100%{box-shadow:0 0 0 15px rgba(37,211,102,0)}}
 @keyframes shine{0%{transform:translateX(-100%)}100%{transform:translateX(200%)}}
+@keyframes marquee{0%{transform:translateX(100%)}100%{transform:translateX(-100%)}}
+.ticker{background:#000;color:#fff;overflow:hidden;white-space:nowrap;padding:9px 0;font-size:15px;font-weight:bold}
+.ticker span{display:inline-block;animation:marquee 18s linear infinite}
+.ticker b{color:#ffd700}
 .header{background:#0a8a4d;color:white;text-align:center;padding:28px 15px 22px}
 .header h1{font-size:38px;animation:float 3s ease-in-out infinite}
 .header p{font-size:18px;margin-top:5px}
@@ -27,14 +31,14 @@ input,select{width:100%;padding:15px;border-radius:12px;border:1px solid #ddd;ba
 .btn{background:#25D366;color:white;border:none;width:100%;padding:16px;border-radius:12px;font-size:19px;font-weight:bold;cursor:pointer;position:relative;overflow:hidden;animation:pulse 2s infinite}
 .btn span{position:absolute;top:0;left:0;width:50%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.4),transparent);animation:shine 2.5s infinite}
 .call-btn{display:block;text-align:center;background:#0a8a4d;color:white;text-decoration:none;padding:16px;border-radius:12px;font-size:19px;font-weight:bold;margin-top:10px}
-.prop-img{width:100%;height:190px;object-fit:cover;border-radius:15px;margin-bottom:10px}
-.prop-card{transition:.3s}
-.prop-card:hover{transform:translateY(-5px)}
 .footer{text-align:center;padding:20px;color:#777;font-size:14px}
 .whatsapp-float{position:fixed;bottom:20px;right:20px;background:#25D366;color:white;width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:30px;text-decoration:none;z-index:100;animation:pulse 2s infinite}
 </style>
 </head>
 <body>
+
+<!-- UPAR CHALTI HUI PATTI -->
+<div class="ticker"><span>🏡 <b>AHMAD ESTATE</b> • Faisalabad ka Bharosemand Property Dealer • 100% Verified Plots & Ghar • Call: 0301-9485263 • Eden Garden • Madina Town • Citi Housing • D-Ground • FDA City • &nbsp;&nbsp; 🏡 <b>AHMAD ESTATE</b> • 0301-9485263 •</span></div>
 
 <div class="header">
 <h1>🏡 Ahmad Estate</h1>
@@ -45,42 +49,36 @@ input,select{width:100%;padding:15px;border-radius:12px;border:1px solid #ddd;ba
 <div class="card">
 <h2>🔥 Aaj ki Best Deals</h2>
 
-<!-- 1. 5 Marla Plot -->
 <div class="deal">
 <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=400" onerror="this.src='https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=400'">
 <div class="deal-info"><span>5 Marla Plot - Eden Garden</span><b>45 Lakh</b></div>
 <a class="deal-btn" href="https://wa.me/923019485263?text=Mujhe Eden Garden 5 Marla Plot chahiye">Detail</a>
 </div>
 
-<!-- 2. 10 Marla Ghar -->
 <div class="deal">
 <img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=400" onerror="this.src='https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=400'">
 <div class="deal-info"><span>10 Marla Ghar - Madina Town</span><b>1.8 Crore</b></div>
 <a class="deal-btn" href="https://wa.me/923019485263?text=Mujhe Madina Town 10 Marla Ghar chahiye">Detail</a>
 </div>
 
-<!-- 3. 1 Kanal Plot -->
 <div class="deal">
 <img src="https://images.unsplash.com/photo-1500076656116-558758c991c1?w=400" onerror="this.src='https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=400'">
 <div class="deal-info"><span>1 Kanal Plot - Citi Housing</span><b>1.2 Crore</b></div>
 <a class="deal-btn" href="https://wa.me/923019485263?text=Mujhe Citi Housing 1 Kanal Plot chahiye">Detail</a>
 </div>
 
-<!-- 4. Shop -->
 <div class="deal">
 <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=400" onerror="this.src='https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=400'">
 <div class="deal-info"><span>Shop - D-Ground</span><b>85 Lakh</b></div>
 <a class="deal-btn" href="https://wa.me/923019485263?text=Mujhe D-Ground Shop chahiye">Detail</a>
 </div>
 
-<!-- 5. 5 Marla Ghar -->
 <div class="deal">
 <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=400" onerror="this.src='https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=400'">
 <div class="deal-info"><span>5 Marla Ghar - Ghulam Muhammad Abad</span><b>95 Lakh</b></div>
 <a class="deal-btn" href="https://wa.me/923019485263?text=Mujhe GMAbad 5 Marla Ghar chahiye">Detail</a>
 </div>
 
-<!-- 6. 10 Marla Plot -->
 <div class="deal">
 <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=400" onerror="this.src='https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=400'">
 <div class="deal-info"><span>10 Marla Plot - FDA City</span><b>85 Lakh</b></div>
@@ -97,28 +95,6 @@ input,select{width:100%;padding:15px;border-radius:12px;border:1px solid #ddd;ba
 <input type="tel" id="phone" placeholder="WhatsApp Number - 03xx-xxxxxxx">
 <button class="btn" onclick="sendWA()">Price Maloom Karain <span></span></button>
 <a class="call-btn" href="tel:03019485263">📞 Call Karain - 0301-9485263</a>
-</div>
-
-<!-- BIG CARDS BHI PICS KE SAATH -->
-<div class="card prop-card">
-<img class="prop-img" src="https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=800">
-<h2>10 Marla Ghar - Madina Town</h2>
-<p style="color:#666;margin:8px 0">4 Bedroom • 4 Bath • Gas + Bijli • Registry Clear • 1.8 Crore</p>
-<a class="call-btn" style="background:#25D366" href="https://wa.me/923019485263?text=Mujhe Madina Town wala Ghar dekhna hai">WhatsApp Par Detail Mangwain</a>
-</div>
-
-<div class="card prop-card">
-<img class="prop-img" src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=800">
-<h2>5 Marla Plot - Eden Garden</h2>
-<p style="color:#666;margin:8px 0">Corner Plot • Park Facing • Possession • Clear File • 45 Lakh</p>
-<a class="call-btn" style="background:#25D366" href="https://wa.me/923019485263?text=Mujhe Eden Garden wala Plot dekhna hai">WhatsApp Par Detail Mangwain</a>
-</div>
-
-<div class="card prop-card">
-<img class="prop-img" src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800">
-<h2>Shop - D-Ground</h2>
-<p style="color:#666;margin:8px 0">Main Road • Best Location • Rent Income • 85 Lakh</p>
-<a class="call-btn" style="background:#25D366" href="https://wa.me/923019485263?text=Mujhe D-Ground Shop dekhni hai">WhatsApp Par Detail Mangwain</a>
 </div>
 
 <div class="card" style="text-align:center">
@@ -142,4 +118,4 @@ window.open("https://wa.me/923019485263?text="+encodeURIComponent(msg),"_blank")
 }
 </script>
 </body>
-</html>
+</html> 
